@@ -23,7 +23,8 @@
 - Corredor de **1,00** entre a frente da bancada e a ilha. Com a porta da lava-louças aberta (~60), sobram ~40. Com a do forno aberta (~50), sobram ~50.
 - 1,33 livre até a parede sul; o lado norte fica aberto até o hall.
 - Na sobreposição, a ilha cai sobre a parede entre banheiro e closet do MainFloor.
-- A definir: altura (90 assumida), tomada no piso e se terá cuba ou banquetas. Sem marcenaria.
+- **Sem cuba** (decisão do usuário, 08/12, depois da emissão das pranchas: a nota "cuba?" das pranchas R08 fica respondida e sai na próxima revisão). Sem água ou esgoto na ilha.
+- A definir: altura (90 assumida), tomada no piso e banquetas. Sem marcenaria.
 
 ## Planta geral (R08)
 - UP-01 com a bancada (rótulos curtos), a coifa, a ilha, a borda da cobertura e as cotas da cozinha.
